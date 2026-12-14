@@ -1,0 +1,14 @@
+{
+  "name": "Art · ARTOS assistant",
+  "short_name": "Art",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f3f0",
+  "theme_color": "#f5f3f0",
+  "icons": [
+    { "src": "icons/art-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/art-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/art.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
